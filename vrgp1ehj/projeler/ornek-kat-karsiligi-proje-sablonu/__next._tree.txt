@@ -1,0 +1,13 @@
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/chunks/2qghxk6qnq248.css","style"]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/066ba92c8fc1c222-s.p.3lj349bs9hfu1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/07c7676b89ed2778-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/13355f8808aafd40-s.p.198xu-2bu0foz.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/2da4f60ed3b00b11-s.p.0xxdg0o7uh536.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/ba63f6a0e436df8e-s.p.3-6t-g6q0vh0a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/bf56aec03b6c512f-s.p.2-6hkzwn24m5-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/c0a0872b54d5f580-s.p.1oqo1buse5xew.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/osmaniye-demolar/vrgp1ehj/_next/static/media/f88683b112f86fce-s.p.2omtmoo94goav.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"ornek-kat-karsiligi-proje-sablonu","s":["devam-eden","tamamlanan"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"projeler","h":64,"c":"$Q2"}]]
+0:{"b":"W5SGtyYpZ7hvFIok-_J2a","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

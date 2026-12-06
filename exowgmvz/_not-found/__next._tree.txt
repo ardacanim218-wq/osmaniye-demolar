@@ -1,0 +1,4 @@
+:HL["/osmaniye-demolar/exowgmvz/_next/static/chunks/0k-4zd-1eycd2.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"Tq4HF23mB-5FeyVEQr70R","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
