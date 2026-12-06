@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/osmaniye-demolar/ldgidffn/_next/static/chunks/0oj8t6bk6euiu.js"
+4:"/osmaniye-demolar/ldgidffn/_next/static/chunks/3yjc17sqo7pk2.js"
+5:"/osmaniye-demolar/ldgidffn/_next/static/chunks/20p44udy_0u1s.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"$Sreact.suspense"
+d:"/osmaniye-demolar/ldgidffn/_next/static/chunks/13cf5g05ibz4y.js"
+e:"/osmaniye-demolar/ldgidffn/_next/static/chunks/1oi0wtlce8ebd.js"
+f:I[26059,["$3","$4","$5","$d","$e"],"KesifForm"]
+10:I[97367,["$3","$4","$5"],"OutletBoundary"]
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","div",null,{"className":"mx-auto max-w-[1440px] px-5 md:px-10 pb-14 pt-14 md:pb-20 md:pt-24","children":[["$","p",null,{"className":"label text-mute","children":["01"," — ","Keşif talebi"]}],["$","h1",null,{"className":"mt-6 max-w-5xl font-serif text-[48px] leading-[0.98] tracking-[-0.015em] md:text-[96px]","children":["Önce ",["$","em",null,{"children":"mekânı görelim."}]]}],["$","p",null,{"className":"mt-8 max-w-2xl text-[16px] leading-relaxed text-mute md:text-[17px]","children":"Uygun olduğunuz günü ve saat aralığını seçin; ekibimiz sizi arayarak keşif randevusunu teyit etsin."}]]}],["$","div",null,{"className":"mx-auto max-w-[1440px] px-5 md:px-10 pb-28","children":["$","$c",null,{"children":["$","$Lf",null,{}]}]}]],[["$","script","script-0",{"src":"/osmaniye-demolar/ldgidffn/_next/static/chunks/13cf5g05ibz4y.js","async":true}],["$","script","script-1",{"src":"/osmaniye-demolar/ldgidffn/_next/static/chunks/1oi0wtlce8ebd.js","async":true}]],["$","$L10",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+1:[["children",{"s":"kesif","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1f1e1c"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ücretsiz Keşif Talebi | Liva Yapı Dizayn Osmaniye"}],["$","meta","1",{"name":"description","content":"Osmaniye'de tadilat, mutfak, banyo ve dekorasyon projeleriniz için Liva Yapı Dizayn'dan yerinde keşif talep edin."}],["$","meta","2",{"name":"application-name","content":"Liva Yapı Dizayn"}],["$","meta","3",{"name":"keywords","content":"Osmaniye tadilat,Osmaniye iç mimar,Osmaniye mutfak tasarımı,Osmaniye banyo yenileme,Osmaniye dekorasyon,Osmaniye komple ev tadilatı,Osmaniye parke seramik"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","5",{"name":"googlebot","content":"noindex, nofollow, noimageindex"}],["$","meta","6",{"name":"demo-status","content":"Demo tasarım – işletme onayına sunulmuştur"}],["$","link","7",{"rel":"canonical","href":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/kesif/"}],["$","meta","8",{"property":"og:title","content":"Ücretsiz Keşif Talebi | Liva Yapı Dizayn Osmaniye"}],["$","meta","9",{"property":"og:description","content":"Osmaniye'de tadilat, mutfak, banyo ve dekorasyon projeleriniz için Liva Yapı Dizayn'dan yerinde keşif talep edin."}],["$","meta","10",{"property":"og:url","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/kesif/"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Liva Yapı Dizayn"}],["$","meta","13",{"name":"twitter:description","content":"Liva Yapı Dizayn; Osmaniye'de komple ev tadilatı, mutfak tasarımı, banyo yenileme ve iç dekorasyon projelerini keşiften teslime tek elden yürütür."}],["$","meta","14",{"name":"twitter:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/og.jpg"}],["$","link","15",{"rel":"icon","href":"/osmaniye-demolar/ldgidffn/icon.svg?icon.1bbk-h1tlgw8b.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"HbH6SHFavRHgKwdMTHHf0"}
+11:null
+19:true
+a:300
+a:C
+8:"$undefined"
+18:"$undefined"
+12:"$undefined"

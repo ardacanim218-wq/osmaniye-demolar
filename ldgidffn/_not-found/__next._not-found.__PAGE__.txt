@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/osmaniye-demolar/ldgidffn/_next/static/chunks/0oj8t6bk6euiu.js"
+4:"/osmaniye-demolar/ldgidffn/_next/static/chunks/3yjc17sqo7pk2.js"
+5:"/osmaniye-demolar/ldgidffn/_next/static/chunks/20p44udy_0u1s.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:I[22016,["$3","$4","$5"],""]
+d:I[97367,["$3","$4","$5"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4","$5"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4","$5"],"$13"]
+15:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto max-w-[1440px] px-5 md:px-10 py-32","children":[["$","p",null,{"className":"label text-mute","children":"404"}],["$","h1",null,{"className":"mt-6 font-serif text-[56px] leading-none md:text-[96px]","children":["Bu sayfa ",["$","em",null,{"children":"henüz inşa edilmedi."}]]}],["$","$Lc",null,{"href":"/","className":"mt-10 inline-block border-b border-anth pb-1 text-[13px] uppercase tracking-[0.18em]","children":"Ana sayfaya dön"}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$a"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#1f1e1c"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Liva Yapı Dizayn | Yaşam Alanlarınıza Yeni Bir Kimlik"}],["$","meta","1",{"name":"description","content":"Liva Yapı Dizayn; Osmaniye'de komple ev tadilatı, mutfak tasarımı, banyo yenileme ve iç dekorasyon projelerini keşiften teslime tek elden yürütür."}],["$","meta","2",{"name":"application-name","content":"Liva Yapı Dizayn"}],["$","meta","3",{"name":"keywords","content":"Osmaniye tadilat,Osmaniye iç mimar,Osmaniye mutfak tasarımı,Osmaniye banyo yenileme,Osmaniye dekorasyon,Osmaniye komple ev tadilatı,Osmaniye parke seramik"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","5",{"name":"googlebot","content":"noindex, nofollow, noimageindex"}],["$","meta","6",{"name":"demo-status","content":"Demo tasarım – işletme onayına sunulmuştur"}],["$","link","7",{"rel":"canonical","href":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/"}],["$","meta","8",{"property":"og:title","content":"Liva Yapı Dizayn | Yaşam Alanlarınıza Yeni Bir Kimlik"}],["$","meta","9",{"property":"og:description","content":"Liva Yapı Dizayn; Osmaniye'de komple ev tadilatı, mutfak tasarımı, banyo yenileme ve iç dekorasyon projelerini keşiften teslime tek elden yürütür."}],["$","meta","10",{"property":"og:url","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/"}],["$","meta","11",{"property":"og:site_name","content":"Liva Yapı Dizayn"}],["$","meta","12",{"property":"og:locale","content":"tr_TR"}],["$","meta","13",{"property":"og:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Liva Yapı Dizayn – Osmaniye"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Liva Yapı Dizayn"}],["$","meta","20",{"name":"twitter:description","content":"Liva Yapı Dizayn; Osmaniye'de komple ev tadilatı, mutfak tasarımı, banyo yenileme ve iç dekorasyon projelerini keşiften teslime tek elden yürütür."}],["$","meta","21",{"name":"twitter:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ldgidffn/og.jpg"}],["$","link","22",{"rel":"icon","href":"/osmaniye-demolar/ldgidffn/icon.svg?icon.1bbk-h1tlgw8b.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$a"}},"u":"$@17","b":"HbH6SHFavRHgKwdMTHHf0"}
+f:null
+17:true
+a:300
+a:C
+8:"$undefined"
+16:"$undefined"
+10:"$undefined"

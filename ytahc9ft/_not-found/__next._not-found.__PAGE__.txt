@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:"/osmaniye-demolar/ytahc9ft/_next/static/chunks/27q5ggyunhfqu.js"
+4:"/osmaniye-demolar/ytahc9ft/_next/static/chunks/3yjc17sqo7pk2.js"
+5:"/osmaniye-demolar/ytahc9ft/_next/static/chunks/13l3mokmtwyyy.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:I[22016,["$3","$4","$5"],""]
+d:I[97367,["$3","$4","$5"],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[97367,["$3","$4","$5"],"$11"]
+13:"MetadataBoundary"
+14:I[97367,["$3","$4","$5"],"$13"]
+15:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-[1240px] px-5 md:px-8 py-28 text-center md:py-36","children":[["$","p",null,{"className":"kicker","children":"404"}],["$","h1",null,{"className":"display mt-4 text-[40px] md:text-[56px]","children":"Aradığınız sayfa bulunamadı"}],["$","p",null,{"className":"mx-auto mt-4 max-w-md text-slate","children":"Bağlantı değişmiş ya da sayfa kaldırılmış olabilir."}],["$","div",null,{"className":"mt-10 flex flex-wrap justify-center gap-3","children":[["$","$Lc",null,{"href":"/","className":"btn btn-primary","children":"Ana sayfa"}],["$","$Lc",null,{"href":"/randevu","className":"btn btn-light","children":"Online randevu"}]]}]]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$a"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Elegant Güzellik Merkezi | Kendinize Ayırdığınız En Güzel Zaman"}],["$","meta","1",{"name":"description","content":"Elegant Güzellik Merkezi; Osmaniye Merkez, Alibeyli Mahallesi'nde lazer epilasyon ve cilt bakımı hizmetleri için online randevu talebi ve seans takibi sunar. Toprakkale Garajı yakını."}],["$","meta","2",{"name":"application-name","content":"Elegant Güzellik Merkezi"}],["$","meta","3",{"name":"keywords","content":"Osmaniye güzellik merkezi,Osmaniye lazer epilasyon,Osmaniye cilt bakımı,Alibeyli güzellik merkezi,Osmaniye online randevu güzellik,Toprakkale Garajı yakını güzellik merkezi"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","5",{"name":"googlebot","content":"noindex, nofollow, noimageindex"}],["$","meta","6",{"name":"demo-status","content":"Demo tasarım – işletme onayına sunulmuştur"}],["$","link","7",{"rel":"canonical","href":"https://ardacanim218-wq.github.io/osmaniye-demolar/ytahc9ft/"}],["$","meta","8",{"property":"og:title","content":"Elegant Güzellik Merkezi | Kendinize Ayırdığınız En Güzel Zaman"}],["$","meta","9",{"property":"og:description","content":"Elegant Güzellik Merkezi; Osmaniye Merkez, Alibeyli Mahallesi'nde lazer epilasyon ve cilt bakımı hizmetleri için online randevu talebi ve seans takibi sunar. Toprakkale Garajı yakını."}],["$","meta","10",{"property":"og:url","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ytahc9ft/"}],["$","meta","11",{"property":"og:site_name","content":"Elegant Güzellik Merkezi"}],["$","meta","12",{"property":"og:locale","content":"tr_TR"}],["$","meta","13",{"property":"og:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ytahc9ft/og.jpg"}],["$","meta","14",{"property":"og:image:width","content":"1200"}],["$","meta","15",{"property":"og:image:height","content":"630"}],["$","meta","16",{"property":"og:image:alt","content":"Elegant Güzellik Merkezi – Osmaniye"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"Elegant Güzellik Merkezi"}],["$","meta","20",{"name":"twitter:description","content":"Elegant Güzellik Merkezi; Osmaniye Merkez, Alibeyli Mahallesi'nde lazer epilasyon ve cilt bakımı hizmetleri için online randevu talebi ve seans takibi sunar. Toprakkale Garajı yakını."}],["$","meta","21",{"name":"twitter:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/ytahc9ft/og.jpg"}],["$","link","22",{"rel":"icon","href":"/osmaniye-demolar/ytahc9ft/icon.svg?icon.166m1y10q-6ul.svg","sizes":"any","type":"image/svg+xml"}],["$","$L15","23",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@16","v":null,"s":"$a"}},"u":"$@17","b":"sZ1RQHLbQDH5tsNxy9Fyx"}
+f:null
+17:true
+a:300
+a:C
+8:"$undefined"
+16:"$undefined"
+10:"$undefined"
