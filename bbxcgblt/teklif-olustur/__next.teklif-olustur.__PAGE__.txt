@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:"/osmaniye-demolar/bbxcgblt/_next/static/chunks/3kd0gwfm-w7nu.js"
+4:"/osmaniye-demolar/bbxcgblt/_next/static/chunks/25avs4j-a3c0j.js"
+5:"/osmaniye-demolar/bbxcgblt/_next/static/chunks/2utu2kfkom_1c.js"
+6:I[39756,["$3","$4","$5"],"default"]
+7:I[37457,["$3","$4","$5"],"default"]
+c:"/osmaniye-demolar/bbxcgblt/_next/static/chunks/1jlury63p2o18.js"
+d:"/osmaniye-demolar/bbxcgblt/_next/static/chunks/1zp9ixnejphfq.js"
+e:I[11004,["$3","$4","$5","$c","$d"],"OfferBuilder"]
+f:I[97367,["$3","$4","$5"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$3","$4","$5"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$3","$4","$5"],"$15"]
+17:I[27201,["$3","$4","$5"],"IconMark"]
+9:X
+9:C
+a:X
+b:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Ana sayfa\",\"item\":\"https://ardacanim218-wq.github.io/osmaniye-demolar/bbxcgblt/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Teklif Oluştur\",\"item\":\"https://ardacanim218-wq.github.io/osmaniye-demolar/bbxcgblt/teklif-olustur\"}]}"}}],["$","section",null,{"className":"relative overflow-hidden border-b hair","children":[["$","div",null,{"className":"grid-lines pointer-events-none absolute inset-0","aria-hidden":true}],["$","div",null,{"className":"mx-auto max-w-[1360px] px-5 md:px-10 relative pb-14 pt-14 md:pb-20 md:pt-24","children":[["$","div",null,{"className":"flex items-center gap-4","children":[["$","span",null,{"className":"eyebrow text-champ","children":"05"}],["$","span",null,{"className":"h-px w-12 bg-champ/60","aria-hidden":true}],["$","span",null,{"className":"eyebrow text-smoke","children":"Teklif oluştur"}]]}],["$","h1",null,{"className":"display mt-8 max-w-6xl text-[38px] sm:text-[56px] md:text-[72px] lg:text-[96px] xl:text-[104px]","children":["Dört adımda ",["$","span",null,{"className":"text-champ","children":"size özel"}]," teklif"]}],["$","p",null,{"className":"mt-8 max-w-2xl text-[16px] leading-relaxed text-smoke md:text-[18px]","children":"Tarihinizi, misafir sayınızı ve konseptinizi paylaşın. Talebiniz işletmeye iletilir; fiyat otomatik hesaplanmaz, size özel teklif hazırlanır."}],"$undefined"]}]]}],["$","section",null,{"className":"py-14 md:py-20","children":["$","div",null,{"className":"mx-auto max-w-[1360px] px-5 md:px-10 ","children":["$","$Le",null,{}]}]}]],[["$","script","script-0",{"src":"/osmaniye-demolar/bbxcgblt/_next/static/chunks/1jlury63p2o18.js","async":true}],["$","script","script-1",{"src":"/osmaniye-demolar/bbxcgblt/_next/static/chunks/1zp9ixnejphfq.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+1:[["children",{"s":"teklif-olustur","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@8","v":"$9","s":"$a"},"c":"$Qb"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0b0a09"}],["$","meta","3",{"name":"color-scheme","content":"dark"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Teklif Oluştur | Kaya Event Osmaniye"}],["$","meta","1",{"name":"description","content":"Kaya Event için düğün veya nişan teklifi oluşturun: tarih, misafir sayısı, konsept ve ekstra taleplerinizi dört adımda paylaşın."}],["$","meta","2",{"name":"application-name","content":"Kaya Event"}],["$","meta","3",{"name":"keywords","content":"Osmaniye düğün salonu,Osmaniye nişan salonu,Kaya Event Osmaniye,Osmaniye düğün organizasyonu,Adnan Menderes Mahallesi düğün salonu,Osmaniye nişan organizasyonu,Osmaniye düğün mekanı"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow, nocache"}],["$","meta","5",{"name":"googlebot","content":"noindex, nofollow, noimageindex"}],["$","meta","6",{"name":"demo-status","content":"Demo tasarım – işletme onayına sunulmuştur"}],["$","link","7",{"rel":"canonical","href":"https://ardacanim218-wq.github.io/osmaniye-demolar/bbxcgblt/teklif-olustur/"}],["$","meta","8",{"property":"og:title","content":"Teklif Oluştur | Kaya Event Osmaniye"}],["$","meta","9",{"property":"og:description","content":"Kaya Event için düğün veya nişan teklifi oluşturun: tarih, misafir sayısı, konsept ve ekstra taleplerinizi dört adımda paylaşın."}],["$","meta","10",{"property":"og:url","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/bbxcgblt/teklif-olustur/"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Kaya Event"}],["$","meta","13",{"name":"twitter:description","content":"Kaya Event; Osmaniye Merkez Adnan Menderes Mahallesi'nde düğün ve nişan organizasyonları için modern bir salon. Tarihinizi, misafir sayınızı ve konseptinizi paylaşın, size özel teklif hazırlansın."}],["$","meta","14",{"name":"twitter:image","content":"https://ardacanim218-wq.github.io/osmaniye-demolar/bbxcgblt/og.jpg"}],["$","link","15",{"rel":"icon","href":"/osmaniye-demolar/bbxcgblt/icon.svg?icon.3s7sf0iih3ptq.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","16",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$a"}},"u":"$@19","b":"mbdyIoZR68JiofLjSfyCt"}
+11:null
+19:true
+a:300
+a:C
+8:"$undefined"
+18:"$undefined"
+12:"$undefined"
