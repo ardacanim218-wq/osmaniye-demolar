@@ -10,4 +10,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"dogum-gunu","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"organizasyonlar","h":64,"c":"$Q2"}]]
-0:{"b":"qlfF44Psk7tHCF9e3r9QJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"2sOOv9ao8_W_WIWUjP-wh","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

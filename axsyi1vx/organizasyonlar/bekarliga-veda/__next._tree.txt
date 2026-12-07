@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"bekarliga-veda","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"organizasyonlar","h":64,"c":"$Q2"}]]
-0:{"b":"CuhQx7JW02AMe4sOKe71U","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"HxWSD2OrTJj_gjXSsbdxx","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

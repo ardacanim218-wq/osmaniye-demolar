@@ -7,4 +7,4 @@
 :HL["/osmaniye-demolar/exowgmvz/_next/static/media/f36d61f2f30b50ce-s.p.22x-ws2e_cdqh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tarih-sorgula","h":64,"c":"$Q2"}]]
-0:{"b":"KG67ereqGEbifpPLz0JE4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"SPFPMzox7dkV8hbEMbHML","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

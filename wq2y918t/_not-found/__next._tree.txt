@@ -1,4 +1,4 @@
 :HL["/osmaniye-demolar/wq2y918t/_next/static/chunks/30kb5h4m7u1yr.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"G0Y40EF-uqMBNAqZwllYS","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"rOpIkJ8w4Umq6ffTB1HrY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

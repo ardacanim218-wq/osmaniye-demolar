@@ -5,4 +5,4 @@
 :HL["/osmaniye-demolar/uqgkexv6/_next/static/media/b83a6b6f7e32c9fb-s.p.0waiv1vizwwb5.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"randevu","h":64,"c":"$Q2"}]]
-0:{"b":"vdnkbwEahpG74n1iafxTT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"--r96vQSBqRnBCV4OsSS4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

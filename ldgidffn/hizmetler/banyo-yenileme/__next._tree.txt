@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"banyo-yenileme","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"hizmetler","h":64,"c":"$Q2"}]]
-0:{"b":"LloEsbdhQP2WSCv4ElKa-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"o5-UEF8an1o_YMDmEU7KY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

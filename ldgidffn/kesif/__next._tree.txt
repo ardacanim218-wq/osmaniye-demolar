@@ -7,4 +7,4 @@
 :HL["/osmaniye-demolar/ldgidffn/_next/static/media/f7095de3000afb68-s.p.2ytmazkdrg7t9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kesif","h":64,"c":"$Q2"}]]
-0:{"b":"LloEsbdhQP2WSCv4ElKa-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"o5-UEF8an1o_YMDmEU7KY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
