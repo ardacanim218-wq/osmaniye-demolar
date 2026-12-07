@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/xjxkhnzm/_next/static/chunks/1o6oal159bp47.css","style"]
+:HL["/osmaniye-demolar/xjxkhnzm/_next/static/chunks/1g8oegogb6h-t.css","style"]
 :HL["/osmaniye-demolar/xjxkhnzm/_next/static/media/01d6212a423b17a1-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/xjxkhnzm/_next/static/media/0764ac5602169016-s.p.3e08ior5wrhci.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/xjxkhnzm/_next/static/media/2810fda8f234eb20-s.p.2c0pkezzij_il.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -10,4 +10,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kina-gecesi","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"organizasyonlar","h":64,"c":"$Q2"}]]
-0:{"b":"yujER9RdH3NnNg9vgJy15","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"qlfF44Psk7tHCF9e3r9QJ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

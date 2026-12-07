@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/ldgidffn/_next/static/chunks/3khusgm1m97at.css","style"]
+:HL["/osmaniye-demolar/ldgidffn/_next/static/chunks/3qv2h7cxqi95z.css","style"]
 :HL["/osmaniye-demolar/ldgidffn/_next/static/media/125b6750c58ce347-s.p.1icgra-w5i50b.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/ldgidffn/_next/static/media/85e86a88f68a624a-s.p.357dd_6abeqge.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/ldgidffn/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"tas-dokulu-banyo","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"projeler","h":64,"c":"$Q2"}]]
-0:{"b":"HbH6SHFavRHgKwdMTHHf0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"LloEsbdhQP2WSCv4ElKa-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

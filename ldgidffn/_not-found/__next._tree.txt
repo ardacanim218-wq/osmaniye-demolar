@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/ldgidffn/_next/static/chunks/3khusgm1m97at.css","style"]
+:HL["/osmaniye-demolar/ldgidffn/_next/static/chunks/3qv2h7cxqi95z.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"HbH6SHFavRHgKwdMTHHf0","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"LloEsbdhQP2WSCv4ElKa-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

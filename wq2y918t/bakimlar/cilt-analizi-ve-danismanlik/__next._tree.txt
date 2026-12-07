@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/wq2y918t/_next/static/chunks/18__uy41403rb.css","style"]
+:HL["/osmaniye-demolar/wq2y918t/_next/static/chunks/30kb5h4m7u1yr.css","style"]
 :HL["/osmaniye-demolar/wq2y918t/_next/static/media/369631335a87ae76-s.p.1i770ixt5m62g.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/wq2y918t/_next/static/media/41588bc4adb2b863-s.p.25_z0nxfvnd9o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/wq2y918t/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"cilt-analizi-ve-danismanlik","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"bakimlar","h":262208,"c":"$Q2"}]]
-0:{"b":"_cjA-pHOB_EPXVBLkxlfc","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"G0Y40EF-uqMBNAqZwllYS","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

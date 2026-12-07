@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/exowgmvz/_next/static/chunks/0k-4zd-1eycd2.css","style"]
+:HL["/osmaniye-demolar/exowgmvz/_next/static/chunks/3nnpiqp8n-gaw.css","style"]
 :HL["/osmaniye-demolar/exowgmvz/_next/static/media/0a443832218db53c-s.p.28qi1ga78_w_1.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/exowgmvz/_next/static/media/1854c6960aa5e9fd-s.p.2qdkzeru_ecot.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/exowgmvz/_next/static/media/4bd950c905cec094-s.p.2cu9iw-l3ih8o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 :HL["/osmaniye-demolar/exowgmvz/_next/static/media/f36d61f2f30b50ce-s.p.22x-ws2e_cdqh.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"tarih-sorgula","h":64,"c":"$Q2"}]]
-0:{"b":"Tq4HF23mB-5FeyVEQr70R","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"KG67ereqGEbifpPLz0JE4","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

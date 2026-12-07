@@ -1,4 +1,4 @@
-:HL["/osmaniye-demolar/zlyfz4uj/_next/static/chunks/08az5rilh_e2n.css","style"]
+:HL["/osmaniye-demolar/zlyfz4uj/_next/static/chunks/195bv36vtgxyi.css","style"]
 :HL["/osmaniye-demolar/zlyfz4uj/_next/static/media/4032351b19cb998e-s.p.19g-lkcx7iw64.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/zlyfz4uj/_next/static/media/ae969cdefbbb26e9-s.p.2pzdljxrqcf3h.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/osmaniye-demolar/zlyfz4uj/_next/static/media/c88d92cd1256d009-s.p.3yp7td8e17h31.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 :HL["/osmaniye-demolar/zlyfz4uj/_next/static/media/faf223fcebdab05f-s.p.0rrr4v4rsoo3q.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"iletisim","h":64,"c":"$Q2"}]]
-0:{"b":"gtv7CE9MQ9F2Rc89gFYkH","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ozNfoFNQ6r0PxPQEPPr_u","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
