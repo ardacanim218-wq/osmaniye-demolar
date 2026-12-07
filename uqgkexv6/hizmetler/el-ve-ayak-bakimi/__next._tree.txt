@@ -6,4 +6,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"el-ve-ayak-bakimi","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"hizmetler","h":64,"c":"$Q2"}]]
-0:{"b":"4mMRIYJNtufQbU5R0MUJ_","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"vdnkbwEahpG74n1iafxTT","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
