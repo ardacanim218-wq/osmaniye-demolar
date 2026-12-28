@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Rüyam Baza site soruları</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Web siteniz için kısa sorular. Dokunarak cevaplayın, sonunda WhatsApp'tan gönderin.">
+<meta property="og:title" content="Web siteniz için kısa sorular"><meta property="og:description" content="Dokunarak cevaplayın, sonunda WhatsApp'tan gönderin.">
+<link rel="icon" href="../logo.webp"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500..900&display=swap">
+<style>
+:root{color-scheme:light;--ink:#15120f;--soft:#5e564f;--koyu:#8a5a0c;--cizgi:#d9cdbb;--altin:linear-gradient(100deg,#c98a22,#f3cc74 45%,#d6962c)}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#fff;color:var(--ink);font:500 17px/1.5 Montserrat,"Segoe UI",sans-serif;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+h1{margin:0;font-weight:800;font-size:clamp(30px,6vw,46px);line-height:1.1;letter-spacing:-.025em;text-wrap:balance}h1:focus{outline:0}p{margin:0}
+.w{width:100%;max-width:680px;margin:auto;padding-inline:18px}
+header{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid var(--cizgi)}header .w{display:flex;align-items:center;gap:14px;min-height:66px}header img{width:48px;height:auto}#say{font-weight:700;font-size:15px;margin-left:auto;color:var(--soft)}header b{font-weight:800}
+#cub{height:5px;background:#f1eadf}#cub i{display:block;height:100%;width:0;background:var(--altin);transition:width .3s}
+main{flex:1;padding-block:30px 40px}main .w>p{color:var(--soft);margin-top:12px}
+.bas{display:grid;justify-items:center;text-align:center;gap:18px}.bas img{width:min(270px,64vw);height:auto}.bas p{max-width:30em}
+fieldset{border:0;margin:34px 0 0;padding:0}legend,.et{display:block;padding:0;font-weight:700;font-size:19px;line-height:1.35;margin-bottom:12px}
+.sec{display:flex;flex-wrap:wrap;gap:9px}.sec label{position:relative;cursor:pointer}.sec input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}.sec span{display:flex;align-items:center;min-height:48px;padding:9px 18px;border:2px solid var(--cizgi);border-radius:999px;font-weight:600;font-size:16px}.sec input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}.sec input:focus-visible+span{outline:3px solid #b87a18;outline-offset:3px}
+textarea,input[type=text]{display:block;width:100%;font:inherit;color:inherit;background:#fff;border:2px solid var(--cizgi);border-radius:14px;padding:13px 15px;min-height:54px;resize:vertical}.sec+textarea,.sec+input{margin-top:11px}textarea:focus,input[type=text]:focus{outline:3px solid #e2b45a;border-color:var(--koyu)}::placeholder{color:#81776d;opacity:1}
+footer{position:sticky;bottom:0;background:#fff;border-top:1px solid var(--cizgi);padding:11px 0 calc(11px + env(safe-area-inset-bottom,0px))}footer .w{display:flex;gap:10px}
+.b{flex:1;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:11px 20px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:700 17px/1.2 Montserrat,"Segoe UI",sans-serif;cursor:pointer;text-decoration:none;text-align:center}.g{flex:2;background:var(--altin);border-color:#b87a18}.b:focus-visible{outline:3px solid var(--ink);outline-offset:3px}[hidden]{display:none!important}
+.oz{margin:26px 0 0}.oz div{border-top:1px solid var(--cizgi);padding:13px 0}.oz dt{color:var(--soft);font-size:15px}.oz dd{margin:3px 0 0;font-weight:700;white-space:pre-wrap;overflow-wrap:anywhere}.not{margin-top:22px!important;background:#fbf3e2;color:var(--ink)!important;border-radius:16px;padding:16px 18px}
+#kop{width:100%;margin-top:22px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<header><div class="w"><img src="../logo.webp" alt="" width="900" height="900"><b>Rüyam Baza</b><span id="say"></span></div><div id="cub"><i></i></div></header>
+<main><div class="w" id="ek"></div></main>
+<footer><div class="w"><button class="b" id="geri" type="button">Geri</button><button class="b g" id="ileri" type="button">Başla</button><a class="b g" id="yolla" target="_blank" rel="noopener" hidden>WhatsApp’tan gönder</a></div></footer>
+<script>
+{
+/* Cevapların gideceği WhatsApp numarası: başında 90, boşluksuz. Boşsa WhatsApp kişi seçtirir. */
+const NUMARA='';
+const ISLETME='Rüyam Baza',KAYIT='ruyam-sorular-1';
+/* s: soru, c: seçenekler, cok: birden fazla seçilir, y: yazı alanı ipucu, d: hazır cevap */
+const BOL=[
+ ['İşletmeniz','Sizi sitede doğru anlatmamız için.',[
+  {k:'yil',s:'İşletmeniz kaç yılında kuruldu?',y:'Örneğin 2010',kisa:1},
+  {k:'ad',s:'Sitede sizin veya ustanızın adı geçsin mi?',c:['Evet','Hayır'],y:'Evetse adı yazın',kisa:1},
+  {k:'is',s:'Baza, başlık ve yatak dışında ne yapıyorsunuz?',c:['Koltuk','Döşeme','Tamir','Yalnız bunlar'],cok:1,y:'Başka varsa yazın',kisa:1},
+  {k:'fark',s:'Müşteriler sizi neden tercih ediyor?',c:['Fiyat','Kalite','Hızlı teslim','Özel ölçü','Güler yüz'],cok:1,y:'Kendi cümlenizle yazabilirsiniz'}]],
+ ['Ürünler','Yalnızca gerçekten yaptıklarınızı yazacağız.',[
+  {k:'olcu',s:'Hangi ölçülerde baza yapıyorsunuz?',c:['90x190','100x200','120x200','140x190','150x200','160x200','180x200','Özel ölçü'],cok:1,y:'Başka ölçü varsa yazın',kisa:1},
+  {k:'kasa',s:'Kasanın malzemesi ve yüksekliği nedir?',y:'Örneğin çelik, 30 cm',kisa:1},
+  {k:'kumas',s:'Hangi kumaş ve renkler var?',y:'Örneğin kadife, keten; gri, krem, siyah'},
+  {k:'gar',s:'Garanti veriyor musunuz?',c:['Evet','Hayır'],y:'Evetse kaç yıl ve neleri kapsıyor?'},
+  {k:'fiyat',s:'Sitede fiyat yazalım mı?',c:['Evet','Hayır, bana sorsunlar'],y:'Yazılacaksa fiyatlar'}]],
+ ['Sipariş ve teslimat','Müşterinin en çok sorduğu konular.',[
+  {k:'gun',s:'Sipariş ortalama kaç günde hazır olur?',y:'Örneğin 3-5 gün',kisa:1},
+  {k:'yer',s:'Nerelere teslimat yapıyorsunuz?',c:['Osmaniye merkez','İlçeler','Çevre iller','Tüm Türkiye'],cok:1,y:'Eklemek istediğiniz yer',kisa:1},
+  {k:'nak',s:'Teslimat ve kurulum ücretli mi?',c:['İkisi de ücretsiz','Yalnız kurulum ücretsiz','Ücretli','Yere göre değişir'],y:'Açıklama',kisa:1},
+  {k:'ode',s:'Hangi ödeme yolları var?',c:['Nakit','Kart','Taksit','Havale','Kapıda ödeme'],cok:1}]],
+ ['İletişim','Bildiklerimizi yazdık. Yanlışsa üstüne dokunup düzeltin.',[
+  {k:'tel',s:'Sitede görünecek telefon',d:'0545 344 28 20',kisa:1},
+  {k:'wa',s:'Bu numarada WhatsApp açık mı?',c:['Evet','Hayır'],y:'WhatsApp numarası farklıysa yazın',kisa:1},
+  {k:'adr',s:'Adresiniz',d:'Hacı Osmanlı, M. Fevzi Çakmak Cd. No:43, Osmaniye Merkez'},
+  {k:'saat',s:'Çalışma saatleriniz',d:'Pazartesi-cumartesi 08.00-18.00, pazar kapalı'},
+  {k:'sos',s:'Instagram ve diğer hesaplarınız',d:'Instagram: ruyambazaosmaniye'}]],
+ ['Tasarım','Siteniz nasıl görünsün?',[
+  {k:'renk',s:'Hangi renkleri istersiniz?',c:['Logomuzun renkleri','Beyaz ve sade','Koyu ve gösterişli','Siz seçin'],y:'İstediğiniz başka renk',kisa:1},
+  {k:'ornek',s:'Beğendiğiniz bir site var mı?',y:'Adını ya da bağlantısını yazın',kisa:1},
+  {k:'olsun',s:'Mutlaka olsun ya da olmasın dediğiniz bir şey var mı?',y:'Aklınıza geleni yazın'},
+  {k:'alan',s:'Site adresiniz ne olsun?',y:'Örneğin ruyambaza.com',kisa:1},
+  {k:'foto',s:'Ürün ve dükkân fotoğrafı gönderebilir misiniz?',c:['Evet, WhatsApp’tan atarım','Siz gelip çekin','Şimdilik yok']}]]];
+const $=i=>document.getElementById(i),el=(t,o={},...c)=>{const e=Object.assign(document.createElement(t),o);e.append(...c);return e},SON=BOL.length+1;
+let a=0,cv={};BOL.forEach(b=>b[2].forEach(q=>cv[q.k]={c:[],y:q.d||''}));
+try{const k=JSON.parse(localStorage.getItem(KAYIT));if(k){for(const q in cv)if(k.cv?.[q]&&Array.isArray(k.cv[q].c))cv[q]={c:k.cv[q].c.map(String),y:String(k.cv[q].y??'')};a=Math.min(SON,Math.max(0,k.a|0))}}catch{}
+const sakla=()=>{try{localStorage.setItem(KAYIT,JSON.stringify({a,cv}))}catch{}};
+const cevap=q=>[cv[q.k].c.join(', '),cv[q.k].y.trim()].filter(Boolean).join('. ');
+function metin(){const s=[`*${ISLETME}: web sitesi cevapları*`];BOL.forEach(([b,,qs])=>{const v=qs.filter(cevap);if(v.length)s.push('',`*${b}*`,...v.map(q=>`${q.s}\n${cevap(q)}`))});return s.join('\n')}
+function soru(q){const f=el('fieldset'),v=cv[q.k];
+  if(q.c){f.append(el('legend',{textContent:q.s+(q.cok?' (birden fazla seçebilirsiniz)':'')}));const g=el('div',{className:'sec'});q.c.forEach((o,i)=>{const n=el('input',{type:q.cok?'checkbox':'radio',name:q.k,id:q.k+i,checked:v.c.includes(o)});n.addEventListener('change',()=>{v.c=q.cok?q.c.filter((_,j)=>$(q.k+j).checked):[o];sakla()});g.append(el('label',{},n,el('span',{textContent:o})))});f.append(g)}
+  else f.append(el('label',{className:'et',htmlFor:q.k+'y',textContent:q.s}));
+  if(q.y||!q.c){const t=q.kisa?el('input',{type:'text'}):el('textarea',{rows:2});Object.assign(t,{id:q.k+'y',value:v.y,placeholder:q.y||'',maxLength:300});if(q.c)t.setAttribute('aria-label',q.s+' '+q.y);t.addEventListener('input',()=>{v.y=t.value;sakla()});f.append(t)}
+  return f}
+function ciz(odak){const e=$('ek');e.className='w';e.replaceChildren();const h=el('h1',{tabIndex:-1});
+  if(a===0){const d=el('div',{className:'bas'});h.textContent='Web siteniz için birkaç kısa soru';d.append(el('img',{src:'../logo.webp',alt:'Rüyam Baza İmalatı logosu',width:900,height:900}),h,el('p',{textContent:'Beş kısa bölüm var, çoğunda dokunup seçmeniz yeterli. Bilmediğinizi boş geçin. En sonda cevaplarınızı WhatsApp’tan gönderirsiniz.'}));e.append(d)}
+  else if(a<SON){const[b,p,qs]=BOL[a-1];h.textContent=b;e.append(h,el('p',{textContent:p}),...qs.map(soru))}
+  else{h.textContent='Son bir bakın, sonra gönderin';const l=el('dl',{className:'oz'});BOL.forEach(b=>b[2].filter(cevap).forEach(q=>l.append(el('div',{},el('dt',{textContent:q.s}),el('dd',{textContent:cevap(q)})))));
+    const k=el('button',{className:'b',id:'kop',type:'button',textContent:'WhatsApp açılmazsa cevapları kopyala'});k.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(metin());k.textContent='Kopyalandı, mesaja yapıştırın'}catch{k.textContent='Kopyalanamadı, ekran görüntüsü alın'}});
+    e.append(h,el('p',{textContent:'Aşağıdaki düğme WhatsApp’ı cevaplarınızla açar. Mesajın gitmesi için orada gönder tuşuna da basın.'}),el('p',{className:'not',textContent:'Fotoğraflarınız varsa mesajdan sonra aynı sohbete ekleyin. Gündüz ışığında, telefonla çekilmiş 8-10 fotoğraf yeterli.'}),l,k)}
+  $('geri').hidden=a===0;$('ileri').hidden=a===SON;$('yolla').hidden=a!==SON;$('ileri').textContent=a===0?(BOL.some(b=>b[2].some(q=>cv[q.k].c.length))?'Devam et':'Başla'):a===SON-1?'Cevapları gör':'Devam';
+  if(a===SON)$('yolla').href=`https://wa.me/${NUMARA}?text=${encodeURIComponent(metin())}`;
+  $('say').textContent=a>0&&a<SON?`${a} / ${BOL.length}`:'';document.querySelector('#cub i').style.width=Math.min(1,a/BOL.length)*100+'%';
+  if(odak){scrollTo(0,0);h.focus({preventScroll:true})}}
+$('ileri').addEventListener('click',()=>{a=Math.min(SON,a+1);sakla();ciz(1)});$('geri').addEventListener('click',()=>{a=Math.max(0,a-1);sakla();ciz(1)});ciz();
+}
+</script></body></html>
